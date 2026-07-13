@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Left Seat Culture Fly-In Planner</title>
+<link rel="preconnect" href="https://unpkg.com"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="wrap"><span class="eyebrow">LEFT SEAT CULTURE</span><h1>Fly-In Planner</h1><p>Help choose a fair location for the next community fly-in. Select your usual departure airfield—no name or home address is collected.</p></div></header>
+<main class="wrap grid">
+<section class="card"><h2>Add your flight</h2><form id="joinForm">
+<label>Departure airfield<input id="airfieldSearch" list="airfieldList" placeholder="Type Gloucester or EGBJ" required><datalist id="airfieldList"></datalist></label>
+<div class="two"><label>Cruise speed (kt)<input id="speed" type="number" min="40" max="300" value="100"></label><label>Maximum one-way flight<select id="maxMinutes"><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option><option value="90" selected>90 minutes</option><option value="120">2 hours</option><option value="180">3 hours</option></select></label></div>
+<div class="checks"><label><input id="grass" type="checkbox" checked> Grass runway OK</label><label><input id="hard" type="checkbox"> Hard runway required</label><label><input id="fuel" type="checkbox"> Fuel required</label><label><input id="cafe" type="checkbox" checked> Café important</label></div>
+<button type="submit">Add me anonymously</button><p class="small">Only your selected airfield and flying preferences are stored. Locations shown on the map are airfields, not homes.</p><div id="message" role="status"></div>
+</form></section>
+<section class="card stats"><div><span id="count">0</span><small>participants</small></div><div><span id="centre">—</span><small>geographic centre</small></div></section>
+<section class="card results"><h2>Suggested venues</h2><p class="muted">Ranked using estimated flight time, reachability and group preferences. Always check current airfield information, PPR and NOTAMs before planning a flight.</p><div id="ranking"></div></section>
+<section class="card map-card"><div id="map"></div></section>
+</main><footer><div class="wrap">A community planning tool by Left Seat Culture · Planning aid only—not for navigation.</div></footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="/airfields.js"></script><script src="/app.js"></script></body></html>

@@ -1,0 +1,12 @@
+{
+  "name": "lsc-flyin-planner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev public --d1 DB=flyin-planner",
+    "deploy": "wrangler pages deploy public --project-name lsc-flyin-planner"
+  },
+  "devDependencies": {
+    "wrangler": "^4.24.3"
+  }
+}
