@@ -5,4 +5,4 @@ compatibility_date = "2026-07-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "flyin-planner"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "ffda5bc7-f784-47bc-8af0-a80f113bea5d"
