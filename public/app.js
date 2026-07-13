@@ -3,7 +3,7 @@ const byCode = new Map(af.map(a=>[a.code,a]));
 const list = document.querySelector('#airfieldList');
 af.sort((a,b)=>a.name.localeCompare(b.name)).forEach(a=>{const o=document.createElement('option');o.value=`${a.name} (${a.code})`;list.appendChild(o)});
 const map=L.map('map').setView([53,-2],6);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
-let layer=L.layerGroup().addTo(map);
+let layer=L.featureGroup().addTo(map);
 const extractCode=v=>{const m=String(v).toUpperCase().match(/\b([A-Z]{4})\b/);return m?m[1]:String(v).trim().toUpperCase()};
 const nm=(a,b)=>{const R=3440.065,p1=a.lat*Math.PI/180,p2=b.lat*Math.PI/180,dp=(b.lat-a.lat)*Math.PI/180,dl=(b.lon-a.lon)*Math.PI/180;const h=Math.sin(dp/2)**2+Math.cos(p1)*Math.cos(p2)*Math.sin(dl/2)**2;return 2*R*Math.atan2(Math.sqrt(h),Math.sqrt(1-h))};
 
