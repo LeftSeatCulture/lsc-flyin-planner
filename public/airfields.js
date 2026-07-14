@@ -52,5 +52,6 @@ window.AIRFIELDS = [
   {code:'EGPH',name:'Edinburgh',lat:55.9500,lon:-3.3725,surface:'hard',fuel:true,cafe:false},
   {code:'EGPF',name:'Glasgow',lat:55.8719,lon:-4.4331,surface:'hard',fuel:true,cafe:false},
   {code:'EGPK',name:'Prestwick',lat:55.5094,lon:-4.5867,surface:'hard',fuel:true,cafe:true},
+  {code:'EGTO',name:'Rochester',lat:51.3519,lon:0.5033,surface:'hard',fuel:true,cafe:true},
   {code:'EGPE',name:'Inverness',lat:57.5425,lon:-4.0475,surface:'hard',fuel:true,cafe:false}
 ];
